@@ -85,6 +85,9 @@ instead of writing its own, and that is where the backup, the Home guard and the
 The assistant backs up, debloats, builds and installs the launcher, and checks each step with
 screenshots pulled from the TV. With this repo as context it takes about fifteen minutes.
 
+**If it worked on your TV, [star the repo](https://github.com/ahmadbilaldev/cleanyourtv):** it helps
+other people find it.
+
 ## What you get
 
 A home screen that looks like an Apple TV and gets out of the way:
